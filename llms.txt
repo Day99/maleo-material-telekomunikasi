@@ -24,3 +24,6 @@ Kirim jenis material, ukuran/panjang, tipe konektor, dan jumlah lewat WhatsApp; 
 - [DC Power Cable](https://matelco.maleobulava.id/produk/dc-power-cable/): Kabel power DC untuk kebutuhan suplai daya perangkat RRU, BTS dan perangkat telekomunikasi.
 - [Cable Ties](https://matelco.maleobulava.id/produk/cable-ties/): Material pendukung untuk pengikatan dan perapian kabel pada pekerjaan instalasi telekomunikasi.
 - [Rubber Vinyl Tape Set](https://matelco.maleobulava.id/produk/rubber-vinyl-tape-set/): Set rubber dan vinyl electrical tape untuk perlindungan dan finishing sambungan kabel telekomunikasi.
+
+## Teks lengkap
+- https://matelco.maleobulava.id/llms-full.txt — isi semua halaman produk/layanan dalam teks biasa.
